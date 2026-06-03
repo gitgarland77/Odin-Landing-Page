@@ -1,6 +1,9 @@
 body{
     display: flex;
     flex-direction: column;
+    margin:0;
+    padding:0;
+    box-sizing:0;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
@@ -10,6 +13,8 @@ flex-direction: row;
 padding-bottom:80px;
 justify-content: space-between;
 align-items:center;
+padding-left: 300px ;
+padding-right: 300px;
 }
 
 h1{
@@ -33,21 +38,24 @@ ul,a{
 }
 
 img{
-    height:180px;
-    width:180px;
-    
-    
+    height:150px;
+    width:150px;
 
 }
 
 .header-img{
     height:200px;
-    width:100%;
+    width:500px;
+    max-width:100%;
+    display:block;
+    flex-wrap: wrap;
+    padding-left: 100px;
+    padding-right:100px;
 }
 
 .Hero-Section-1,.hero-section-2{
-padding-left: 30px ;
-padding-right: 30px;
+padding-left: 300px ;
+padding-right: 300px;
 background-color: #1F2937;
 color:#E5E7EB;
 }
@@ -56,8 +64,11 @@ color:#E5E7EB;
 display: flex;
 flex-direction: row;
 flex: 1 1 auto;
+padding-left: 300px ;
+padding-right: 300px;
 justify-content: space-between;
 padding-bottom: 90px;
+
 }
 
 
@@ -109,9 +120,6 @@ h3{
     border-radius: 15px;
 }
 
-figcaption{
-    text-align: center;
-}
 
 .section-4{
     display: flex;
@@ -137,31 +145,31 @@ figcaption{
 
 .section-5{
     display:flex;
-    flex: 1 0 auto;
-    flex-shrink: 0;
     flex-direction: row;
-    flex-wrap:wrap;
-    gap:60px;
+    flex-wrap: wrap;
+    min-height:100px ;
+    min-width: 430px;
+    gap:55px;
     justify-content: center;
     align-items: center;
     color:#F9FAF8;
     background-color:#3882F6;
-    max-width: 1500px;
     border-radius: 9px;
-    margin-left:200px;
-    margin-right:200px;
-    margin-top:100px;
-    margin-bottom:100px;     
-    padding:0 20px;
-    }
+    margin: 100px 200px 100px;
+    padding:20px;
+    line-height:2px; 
+}
+
 
 .button-2{
-    border: 2px solid #E5E7EB;  
+    display:flex ;
+    border: 2px solid #E5E7EB;
     border-radius: 8px;
     padding-left:15px;
     padding-right:15px;
     padding-top:2px;
     padding-bottom:2px;
+    flex-wrap: wrap;
 }
 
 .footer-section{
